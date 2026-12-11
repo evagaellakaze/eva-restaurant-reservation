@@ -1,0 +1,6 @@
+/reservation.json
+.env
+.env*
+!.env.example
+/vendor/
+.vscode/
